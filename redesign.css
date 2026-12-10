@@ -278,3 +278,7 @@ main.cs2 .cs-note--small{font-size:13px}
 .card__link--live::after{content:none}
 main.cs2 .cs2-live,.cs2-hero .cs2-live{display:inline-block;margin-top:22px}
 .cs2-hero .cs-hero__tags + .cs2-live{display:table;margin:22px auto 0}
+
+.rec-link{display:inline-block;margin-top:8px;font-size:13px;font-weight:500;color:var(--color-accent);text-decoration:underline;text-underline-offset:3px}
+.h-quote cite .rec-link{display:block;width:fit-content}
+.testimonial cite .rec-link{width:fit-content}
