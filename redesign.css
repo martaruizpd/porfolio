@@ -280,5 +280,7 @@ main.cs2 .cs2-live,.cs2-hero .cs2-live{display:inline-block;margin-top:22px}
 .cs2-hero .cs-hero__tags + .cs2-live{display:table;margin:22px auto 0}
 
 .rec-link{display:inline-block;margin-top:8px;font-size:13px;font-weight:500;color:var(--color-accent);text-decoration:underline;text-underline-offset:3px}
-.h-quote cite .rec-link{display:block;width:fit-content}
-.testimonial cite .rec-link{width:fit-content}
+.rec-note{text-align:center;font-size:14px;color:var(--color-text-muted);margin:20px 0 0}
+.rec-note--left{text-align:left;margin-top:16px}
+.rec-note a{color:var(--color-accent);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.h-quotes{grid-template-columns:1fr;max-width:820px;margin-inline:auto}
